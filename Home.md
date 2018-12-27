@@ -1,6 +1,9 @@
 ### Overview
 The DICOM Viewer allows the user to display and manipulate DICOM images with a streamlined sidebar and viewer, all without leaving Nextcloud. Once the DICOM Viewer application is enabled in Nextcloud, the app immediately and automatically matches all DICOM files with the *.dcm extension and the application/dicom MIME type. For more information, refer to [here](https://nextcloud.com/blog/digital-imaging-for-medicine-in-nextcloud/)
 
+### Installation
+On your Nextcloud, simply navigate to Apps > Multimedia > DICOM Viewer, and enable it.
+
 ### Launch DICOM Viewer with single DICOM file
 Locate a single DICOM file with *.dcm extension. Then, click on it as seen in the screenshot below.
 
